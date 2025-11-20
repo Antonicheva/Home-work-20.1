@@ -1,0 +1,68 @@
+body {
+  background-color: #ADD8E6;
+}
+
+.round-photo {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #000;
+}
+
+.top-nav a {
+  display: inline-block;
+  padding: 8px 15px;
+  margin-right: 10px; 
+  border: 2px solid #000;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #000; 
+  background-color: #ADD8E6;
+  transition: all 0.3s ease;
+}
+
+.top-nav a:hover {
+  background-color: #87CEFA;
+  color: #fff;
+}
+
+.pink-border {
+  border: 3px solid pink;
+  padding: 10px; 
+  border-radius: 8px;
+  display: inline-block;
+  background-color: #ffe6f0;
+}
+
+.highlight-yellow {
+  background-color: yellow;
+  padding: 2px 4px;
+  border-radius: 3px;
+}
+
+#main-title {
+  font-size: 32px;
+}
+
+.gallery-photo {
+  width: 700px;
+  height: 500px;
+  object-fit: cover;
+  margin: 10px;
+  border-radius: 8px;
+  border: 2px solid #000;
+}
+
+.gallery-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.about-text {
+  color: #32CD32;
+  font-size: 16px;
+  line-height: 1.5;
+}
